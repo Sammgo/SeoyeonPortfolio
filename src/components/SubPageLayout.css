@@ -1,0 +1,57 @@
+.subpage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.subpage__title {
+  position: absolute;
+  margin: 0;
+}
+
+.subpage__title img {
+  width: 100%;
+  height: auto;
+}
+
+.subpage__title--about {
+  left: 42.2401%;
+  top: 7.2483%;
+  width: 15.3734%;
+}
+
+.subpage__title--contact {
+  left: 40.6784%;
+  top: 7.2917%;
+  width: 18.57%;
+}
+
+.subpage__title--music {
+  left: 37.0425%;
+  top: 7.2049%;
+  width: 25.9151%;
+}
+
+.subpage__panel {
+  position: absolute;
+  left: 5.6193%;
+  top: 16.5873%;
+  width: 88.7125%;
+  aspect-ratio: 908.86 / 439.18;
+  overflow: hidden;
+}
+
+/* the Music page's panel sits 0.5 units lower in the design */
+.subpage__panel--music {
+  top: 16.6788%;
+}
+
+.subpage__panel img.panel-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  max-width: none;
+}

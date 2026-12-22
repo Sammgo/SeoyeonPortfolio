@@ -1,0 +1,36 @@
+.contact__hotspot {
+  position: absolute;
+  border-radius: 8px;
+  transition: background 0.15s ease;
+}
+
+.contact__hotspot:hover,
+.contact__hotspot:focus-visible {
+  background: rgba(201, 151, 90, 0.18);
+}
+
+.contact__hotspot:focus-visible {
+  outline: 2px solid var(--color-accent-gold);
+  outline-offset: 2px;
+}
+
+.contact__hotspot--instagram {
+  left: 58.3346%;
+  width: 24.0411%;
+  top: 33.1771%;
+  height: 7.2294%;
+}
+
+.contact__hotspot--email {
+  left: 58.3346%;
+  width: 28.8823%;
+  top: 46.4973%;
+  height: 7.2294%;
+}
+
+.contact__hotspot--tiktok {
+  left: 58.3346%;
+  width: 26.0491%;
+  top: 59.7607%;
+  height: 7.0017%;
+}

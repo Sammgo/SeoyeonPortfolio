@@ -1,0 +1,45 @@
+.music__hotspot {
+  position: absolute;
+  display: block;
+  transition: transform 0.18s ease;
+}
+
+.music__hotspot img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: none;
+}
+
+.music__hotspot:hover,
+.music__hotspot:focus-visible {
+  transform: scale(1.06);
+}
+
+.music__hotspot:active {
+  transform: scale(0.95);
+}
+
+.music__hotspot:focus-visible {
+  outline: 3px solid var(--color-accent-gold);
+  outline-offset: 6px;
+  border-radius: 8px;
+}
+
+.music__hotspot--apple {
+  left: 9.1521%;
+  top: 28.7308%;
+  width: 19.1724%;
+}
+
+.music__hotspot--youtube {
+  left: 65.8165%;
+  top: 31.1786%;
+  width: 25.3339%;
+}
+
+.music__hotspot--spotify {
+  left: 37.5943%;
+  top: 67.0978%;
+  width: 24.8113%;
+}

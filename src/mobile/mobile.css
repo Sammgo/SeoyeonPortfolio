@@ -1,0 +1,66 @@
+.m-page {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* 360 x 720 design canvas, full phone width (capped on tablets) */
+.m-stage {
+  position: relative;
+  flex: none;
+  width: min(100vw, 480px);
+  aspect-ratio: 360 / 720;
+}
+
+.m-abs {
+  position: absolute;
+  display: block;
+  margin: 0;
+}
+
+.m-abs img,
+img.m-abs {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: none;
+}
+
+.m-panel {
+  aspect-ratio: 216 / 450;
+}
+
+/* tappable artwork */
+.m-tap {
+  transition: transform 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.m-tap:active {
+  transform: scale(0.96);
+}
+
+.m-tap:focus-visible {
+  outline: 3px solid var(--color-accent-gold);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+/* invisible link areas over text baked into the artwork */
+.m-hotspot {
+  border-radius: 6px;
+  transition: background 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.m-hotspot:active,
+.m-hotspot:focus-visible {
+  background: rgba(201, 151, 90, 0.18);
+}
+
+.m-hotspot:focus-visible {
+  outline: 2px solid var(--color-accent-gold);
+  outline-offset: 2px;
+}

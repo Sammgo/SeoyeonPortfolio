@@ -1,0 +1,82 @@
+:root {
+  --color-bg: #a099b4;
+  --color-bg-light: #b3acc4;
+  --color-panel: #3b281b;
+  --color-panel-soft: #4a3222;
+  --color-text-on-bg: #3b281b;
+  --color-text-on-panel: #e1c6ad;
+  --color-accent-gold: #c9975a;
+
+  --font-display: "Crafty Girls", "Comic Sans MS", system-ui, sans-serif;
+  --font-body: "Crafty Girls", "Comic Sans MS", system-ui, sans-serif;
+
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text-on-bg);
+  font-family: var(--font-body);
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Visually-hidden but accessible to screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --- Fixed-proportion "stage" -------------------------------------------
+   The design is a 1024.5 x 576 (16:9) canvas. Every page positions its
+   artwork in % of this stage, so it scales as one picture and always
+   matches the design. The stage is as large as fits in the window. */
+:root {
+  --stage-w: min(100vw, calc(100svh * 1024.5 / 576));
+}
+
+.stage {
+  position: relative;
+  flex: none;
+  width: var(--stage-w);
+  aspect-ratio: 1024.5 / 576;
+}

@@ -1,0 +1,29 @@
+.home-button {
+  position: absolute;
+  left: 2.1474%;
+  top: 2.8212%;
+  width: 11.225%;
+  display: block;
+  transition: transform 0.18s ease;
+}
+
+.home-button img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+  transform: scale(1.05);
+}
+
+.home-button:active {
+  transform: scale(0.96);
+}
+
+.home-button:focus-visible {
+  outline: 3px solid var(--color-accent-gold);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
