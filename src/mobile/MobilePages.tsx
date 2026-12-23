@@ -75,7 +75,7 @@ export function MobileContact() {
         href={contactLinks.instagram}
         {...external}
         className="m-abs m-hotspot"
-        style={at(91, 438, 148, 28)}
+        style={at(91, 438, 162, 28)}
         aria-label="Open Instagram: swintery_"
       />
       <a
