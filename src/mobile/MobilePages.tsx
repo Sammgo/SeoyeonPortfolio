@@ -69,14 +69,14 @@ export function MobileContact() {
       </h1>
       <MobilePanel
         src={panelContact}
-        alt="Instagram: yullinyu_. Email: yullinsy@gmail.com. TikTok: @yullinseoyeon."
+        alt="Instagram: swintery_. Email: yullinsy@gmail.com. TikTok: @yullinseoyeon."
       />
       <a
         href={contactLinks.instagram}
         {...external}
         className="m-abs m-hotspot"
         style={at(91, 438, 148, 28)}
-        aria-label="Open Instagram: yullinyu_"
+        aria-label="Open Instagram: swintery_"
       />
       <a
         href={`mailto:${contactLinks.email}`}

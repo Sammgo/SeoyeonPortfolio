@@ -7,7 +7,7 @@ export const musicLinks = {
 };
 
 export const contactLinks = {
-  instagram: "https://www.instagram.com/yullinyu_?stkn=NWZ4M2Z0cG5wNjV1&utm_source=qr",
+  instagram: "https://www.instagram.com/swintery_/",
   email: "yullinsy@gmail.com",
   tiktok: "http://www.tiktok.com/@yullinseoyeon",
 };

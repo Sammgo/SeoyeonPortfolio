@@ -13,7 +13,7 @@ export default function Contact() {
     <SubPageLayout page="contact" title="Contact me">
       <img
         src={contactContent}
-        alt="Instagram: yullinyu_. Email: yullinsy@gmail.com. TikTok: @yullinseoyeon."
+        alt="Instagram: swintery_. Email: yullinsy@gmail.com. TikTok: @yullinseoyeon."
         className="panel-bg"
       />
 
@@ -24,7 +24,7 @@ export default function Contact() {
         target="_blank"
         rel="noreferrer noopener"
         className="contact__hotspot contact__hotspot--instagram"
-        aria-label="Open Instagram: yullinyu_"
+        aria-label="Open Instagram: swintery_"
       />
       <a
         href={`mailto:${contactLinks.email}`}
