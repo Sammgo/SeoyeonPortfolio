@@ -2,9 +2,8 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
+// The site is served from the root of its domain (yullin.me), so no `base`
+// is needed.
 export default defineConfig({
-  // GitHub Pages serves the site from /SeoyeonPortfolio/; everywhere else
-  // (local dev, Vercel) it lives at the root.
-  base: process.env.GITHUB_PAGES ? '/SeoyeonPortfolio/' : '/',
   plugins: [react()],
 })
